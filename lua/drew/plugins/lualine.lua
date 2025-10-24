@@ -5,9 +5,9 @@ return {
     local lualine = require("lualine")
     local lazy_status = require("lazy.status")
     lualine.setup({
+      icons_enabled = true,
       options = {
-        theme = "catppuccin", -- ← let Catppuccin drive the bar colors
-        globalstatus = true,
+        theme = "auto", -- ← let Catppuccin drive the bar colors
       },
       sections = {
         lualine_x = {
